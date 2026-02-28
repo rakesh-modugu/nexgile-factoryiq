@@ -24,4 +24,5 @@ This project was developed using a **Mock-Driven Development (MDD)** architectur
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-github-repo-url>
+   git clone https://github.com/rakesh-modugu/nexgile-factoryiq
+   
